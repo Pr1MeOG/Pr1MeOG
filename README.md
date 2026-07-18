@@ -31,7 +31,7 @@ A full-stack storefront for digital products and services, with authentication, 
 
 `React` · `Vite` · `Node.js` · `Express` · `MongoDB`
 
-[Repository](https://github.com/Pr1MeOG/Vision-Cart) · [Live project](https://vision-cart.vercel.app/)
+[Repository](https://github.com/Pr1MeOG/cartsy) · [Live project](https://cartsy-phi.vercel.app/)
 
 <br />
 
