@@ -1,121 +1,125 @@
+<!--
+  PR1ME PROFILE SYSTEM
+  Custom animated GitHub profile README
+  JavaScript is intentionally not used because GitHub README pages do not execute it.
+-->
+
 <div align="center">
-  <img src="./assets/prime-header.svg" alt="Pr1Me — Abhishek Sharma, Full-Stack Developer and Community Manager" width="100%" />
+  <a href="https://portfolio.abhishekk.me/">
+    <img src="./assets/hero.svg" alt="Pr1Me — Abhishek Sharma" width="100%" />
+  </a>
 </div>
 
 <br />
 
-## About
+<div align="center">
 
-I’m **Abhishek Sharma**, known online as **Pr1Me** — a full-stack developer and community manager based in India.
+[Portfolio](https://portfolio.abhishekk.me/) &nbsp;·&nbsp;
+[Email](mailto:hello@abhishekk.me) &nbsp;·&nbsp;
+[GitHub](https://github.com/Pr1MeOG) &nbsp;·&nbsp;
+Discord `pr1me000`
 
-Most of my work sits where product development meets operations. I build web platforms, internal dashboards, automations, community systems, and digital tools — then keep refining them until they are useful, fast, and easy to run.
+</div>
 
-[Portfolio](https://portfolio.abhishekk.me/) · [Email](mailto:hello@abhishekk.me) · [GitHub](https://github.com/Pr1MeOG) · **Discord:** `pr1me000`
+<br />
+
+## 01 — Identity
+
+I’m **Abhishek Sharma**, known online as **Pr1Me**.
+
+I work across product development and community operations—building web platforms, automation systems, dashboards, backends, and online communities. I care more about making systems feel intentional and useful than filling a profile with every tool I have touched.
+
+<br />
+
+<img src="./assets/current-signal.svg" alt="Current focus: Cartsy, web experiences, infrastructure, and communities" width="100%" />
+
+<br />
+
+## 02 — Selected work
+
+### [Cartsy](https://github.com/Pr1MeOG/Vision-Cart) <sup>01</sup>
+
+A full-stack digital products and services platform covering storefront flows, authentication, orders, payments, admin operations, support tooling, and supplier-side systems.
+
+`React` `Vite` `Node.js` `Express` `MongoDB`
+
+[Repository](https://github.com/Pr1MeOG/Vision-Cart) &nbsp;↗&nbsp; [Live project](https://vision-cart.vercel.app/)
 
 ---
 
-## Current focus
+### [Personal Portfolio](https://github.com/Pr1MeOG/Portfolio) <sup>02</sup>
 
-- Building and improving **Cartsy**
-- Creating modern, interaction-focused web experiences
-- Learning scalable backend and infrastructure systems
-- Managing and growing online communities
+A motion-focused personal portfolio built to present my work and identity without using the usual boxed developer-template layout.
+
+`TypeScript` `React` `Vite` `Tailwind CSS`
+
+[Repository](https://github.com/Pr1MeOG/Portfolio) &nbsp;↗&nbsp; [Live project](https://portfolio.abhishekk.me/)
 
 ---
 
-## Featured work
+### Gitty <sup>03</sup>
 
-### 01 — [Cartsy](https://github.com/Pr1MeOG/Vision-Cart)
+A lightweight Git automation system for scheduled commits, configurable timing rules, process management, and persistent run logs.
 
-A full-stack storefront for digital products and services, with authentication, order workflows, payments, admin operations, customer support tooling, and Discord integration.
+`Node.js` `Git` `PM2` `Automation`
 
-`React` · `Vite` · `Node.js` · `Express` · `MongoDB`
+**Source currently private.** This avoids publishing a fake or broken repository link.
 
-[Repository](https://github.com/Pr1MeOG/cartsy) · [Live project](https://cartsy-phi.vercel.app/)
+---
 
-<br />
+### [SmartStudyTracker](https://github.com/Pr1MeOG/SmartStudyTracker) <sup>04</sup>
 
-### 02 — [Personal Portfolio](https://github.com/Pr1MeOG/Portfolio)
+A full-stack study management system for sessions, chapters, homework, attendance, tests, revision, goals, streaks, analytics, and admin workflows.
 
-A personal web experience built around motion, interaction, and a more intentional developer identity rather than a standard portfolio template.
-
-`TypeScript` · `React` · `Vite` · `Tailwind CSS`
-
-[Repository](https://github.com/Pr1MeOG/Portfolio) · [Live project](https://portfolio.abhishekk.me/)
-
-<br />
-
-### 03 — Gitty
-
-A lightweight Git automation tool for scheduling recurring commits, managing configurable timing, and keeping a clear record of automated runs.
-
-`Node.js` · `Git` · `PM2` · `Automation`
-
-**Source:** currently private · **Status:** active personal tool
-
-<!-- Replace the line above with a repository link after Gitty is published. -->
-
-<br />
-
-### 04 — [SmartStudyTracker](https://github.com/Pr1MeOG/SmartStudyTracker)
-
-A full-stack study management system covering subjects, sessions, chapters, homework, attendance, tests, revision, goals, analytics, streaks, and admin workflows.
-
-`TypeScript` · `React` · `Node.js` · `Express` · `PostgreSQL`
+`TypeScript` `React` `Node.js` `Express` `PostgreSQL`
 
 [Repository](https://github.com/Pr1MeOG/SmartStudyTracker)
 
----
+<br />
 
-## Core technologies
+## 03 — Core stack
 
-**Frontend**
+<img src="./assets/stack-marquee.svg" alt="Animated core technology stack" width="100%" />
 
-[![Frontend technologies](https://skillicons.dev/icons?i=react,ts,js,tailwind&theme=dark)](https://skillicons.dev)
+<br />
 
-**Backend**
-
-[![Backend technologies](https://skillicons.dev/icons?i=nodejs,express&theme=dark)](https://skillicons.dev)
-
-**Database and infrastructure**
-
-[![Database and infrastructure technologies](https://skillicons.dev/icons?i=mongodb,postgres,redis,cloudflare,vercel&theme=dark)](https://skillicons.dev)
-
-**Tools**
-
-[![Development tools](https://skillicons.dev/icons?i=git,github,postman&theme=dark)](https://skillicons.dev)
-
----
-
-## GitHub activity
+## 04 — Activity
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Pr1MeOG&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f0f6fc&text_color=8b949e&icon_color=58a6ff&rank_icon=github"
+    src="https://github-readme-stats.vercel.app/api?username=Pr1MeOG&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&text_color=8da2b8&icon_color=2da9ff&ring_color=2da9ff"
     alt="Pr1MeOG GitHub statistics"
   />
 </div>
 
 <br />
 
-<div align="center">
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Pr1MeOG/Pr1MeOG/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Pr1MeOG/Pr1MeOG/output/github-contribution-grid-snake.svg"
+  />
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Pr1MeOG&bg_color=0d1117&color=8b949e&line=58a6ff&point=f0f6fc&area=true&hide_border=true"
-    alt="Pr1MeOG contribution activity graph"
+    alt="Animated GitHub contribution snake"
+    src="https://raw.githubusercontent.com/Pr1MeOG/Pr1MeOG/output/github-contribution-grid-snake-dark.svg"
     width="100%"
   />
-</div>
-
----
-
-## Connect
-
-For project discussions, collaborations, community work, or anything worth building:
-
-[**Portfolio**](https://portfolio.abhishekk.me/) · [**Email**](mailto:hello@abhishekk.me) · [**GitHub**](https://github.com/Pr1MeOG) · **Discord:** `pr1me000`
+</picture>
 
 <br />
 
-<div align="center">
-  <sub>Designed and maintained by <strong>Pr1Me</strong>.</sub>
-</div>
+## 05 — Connect
+
+For project discussions, community systems, collaborations, or anything worth building:
+
+**[portfolio.abhishekk.me](https://portfolio.abhishekk.me/)**  
+**[hello@abhishekk.me](mailto:hello@abhishekk.me)**  
+**Discord:** `pr1me000`
+
+<br />
+
+<img src="./assets/footer.svg" alt="Designed and maintained by Pr1Me" width="100%" />
