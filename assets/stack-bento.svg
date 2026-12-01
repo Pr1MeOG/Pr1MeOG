@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="1200" height="184" fill="none">
+  <defs>
+    <linearGradient id="stackBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E17"/>
+      <stop offset="100%" stop-color="#05080E"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="182" rx="18" fill="url(#stackBg)" stroke="#1E293B" stroke-width="1.4"/>
+
+  <!-- Group 1: Frontend -->
+  <g transform="translate(28, 24)">
+    <text x="0" y="16" fill="#64748B" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.4">FRONTEND &amp; MOTION</text>
+    <g transform="translate(0, 32)" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="600">
+      <rect width="98" height="32" rx="9" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.28"/><text x="15" y="20.5" fill="#E2E8F0">TypeScript</text>
+      <rect x="108" width="68" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/><text x="125" y="20.5" fill="#CBD5E1">React</text>
+      <rect x="186" width="76" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/><text x="202" y="20.5" fill="#CBD5E1">Next.js</text>
+      <rect x="272" width="96" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/><text x="287" y="20.5" fill="#CBD5E1">Tailwind</text>
+      <rect y="44" width="74" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/><text x="18" y="64.5" fill="#CBD5E1">Vite</text>
+      <rect x="84" y="44" width="84" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/><text x="99" y="64.5" fill="#67E8F9">WebGL2</text>
+      <rect x="178" y="44" width="92" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/><text x="193" y="64.5" fill="#CBD5E1">Nunjucks</text>
+    </g>
+  </g>
+
+  <line x1="416" y1="26" x2="416" y2="158" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Group 2: Backend & Data -->
+  <g transform="translate(442, 24)">
+    <text x="0" y="16" fill="#64748B" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.4">BACKEND &amp; DATA</text>
+    <g transform="translate(0, 32)" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="600">
+      <rect width="84" height="32" rx="9" fill="#0F172A" stroke="#34D399" stroke-opacity="0.28"/><text x="17" y="20.5" fill="#E2E8F0">Node.js</text>
+      <rect x="94" width="84" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/><text x="111" y="20.5" fill="#CBD5E1">Express</text>
+      <rect x="188" width="104" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/><text x="204" y="20.5" fill="#CBD5E1">PostgreSQL</text>
+      <rect y="44" width="94" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/><text x="16" y="64.5" fill="#CBD5E1">MongoDB</text>
+      <rect x="104" y="44" width="86" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/><text x="121" y="64.5" fill="#CBD5E1">REST APIs</text>
+      <rect x="200" y="44" width="82" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/><text x="218" y="64.5" fill="#6EE7B7">Prisma</text>
+    </g>
+  </g>
+
+  <line x1="806" y1="26" x2="806" y2="158" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Group 3: Automation & Tooling -->
+  <g transform="translate(832, 24)">
+    <text x="0" y="16" fill="#64748B" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.4">SYSTEMS &amp; INFRA</text>
+    <g transform="translate(0, 32)" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="600">
+      <rect width="102" height="32" rx="9" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.28"/><text x="16" y="20.5" fill="#E2E8F0">Discord.js</text>
+      <rect x="112" width="76" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/><text x="128" y="20.5" fill="#CBD5E1">Vercel</text>
+      <rect x="198" width="78" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/><text x="214" y="20.5" fill="#CBD5E1">Docker</text>
+      <rect y="44" width="66" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/><text x="21" y="64.5" fill="#CBD5E1">Git</text>
+      <rect x="76" y="44" width="112" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/><text x="93" y="64.5" fill="#CBD5E1">Automation</text>
+      <rect x="198" y="44" width="76" height="32" rx="9" fill="#0F172A" stroke="#1E293B"/><text x="217" y="64.5" fill="#A5B4FC">Linux</text>
+    </g>
+  </g>
+</svg>
